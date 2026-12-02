@@ -1,0 +1,15 @@
+# Original datasets
+RAW_recipes.csv
+RAW_interactions.csv
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE files
+.vscode/
